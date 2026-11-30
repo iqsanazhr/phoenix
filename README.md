@@ -11,6 +11,12 @@
 
 ---
 
+## Screenshot
+
+<p align="center">
+  <img src="assets/screenshot.png" width="720" alt="Phoenix UI Screenshot" />
+</p>
+
 ## Features
 
 - **Service Manager**: Start/stop **Apache**, **MySQL**, **Mailpit** (plus Nginx, PHP, Redis, Memcached) silently without terminal popups.
