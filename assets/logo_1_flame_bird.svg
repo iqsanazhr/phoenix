@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E1B2E"/>
+      <stop offset="100%" stop-color="#12101B"/>
+    </linearGradient>
+    <linearGradient id="flame1" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FF3D00"/>
+      <stop offset="55%" stop-color="#FF7A00"/>
+      <stop offset="100%" stop-color="#FFD000"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="56" fill="url(#bg1)"/>
+  <path d="M128 38 C142 66, 146 92, 134 114 C156 96, 186 72, 206 58 C196 98, 174 128, 146 144 C172 140, 194 126, 212 112 C194 148, 164 172, 136 180 L128 218 L120 180 C92 172, 62 148, 44 112 C62 126, 84 140, 110 144 C82 128, 60 98, 50 58 C70 72, 100 96, 122 114 C110 92, 114 66, 128 38 Z" fill="url(#flame1)"/>
+  <circle cx="128" cy="140" r="10" fill="#1E1B2E"/>
+</svg>

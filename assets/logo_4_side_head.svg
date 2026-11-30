@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14141F"/>
+      <stop offset="100%" stop-color="#09090F"/>
+    </linearGradient>
+    <linearGradient id="crest" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FF3B00"/>
+      <stop offset="60%" stop-color="#FF8000"/>
+      <stop offset="100%" stop-color="#FFE100"/>
+    </linearGradient>
+    <linearGradient id="beak" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFB700"/>
+      <stop offset="100%" stop-color="#FF6A00"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="56" fill="url(#bg)"/>
+  <!-- Sleek swept-back crest feathers -->
+  <path d="M44 108 C76 74, 118 46, 168 38 C142 58, 126 74, 118 88 C144 74, 174 68, 202 74 C172 86, 152 98, 140 112 C112 112, 82 118, 44 108 Z" fill="url(#crest)"/>
+  <!-- Main head & neck silhouette -->
+  <path d="M56 146 C84 120, 118 106, 154 110 C186 114, 208 134, 214 158 C196 150, 180 148, 166 154 C156 160, 148 176, 150 214 C112 206, 80 184, 56 146 Z" fill="url(#beak)"/>
+  <!-- Sharp hooked beak tip -->
+  <path d="M168 124 C194 128, 212 142, 216 164 C198 152, 182 146, 166 146 Z" fill="#FFE100"/>
+  <!-- Fierce geometric eye -->
+  <polygon points="136,128 164,132 144,142" fill="#14141F"/>
+</svg>
